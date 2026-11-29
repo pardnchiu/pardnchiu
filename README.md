@@ -1,4 +1,4 @@
-Last updated: 2026-11-23
+Last updated: 2026-11-29
 
 # Pardn Chiu (邱敬幃)
 
@@ -47,6 +47,7 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 ### Frontend
 
 - **[NanoMD](https://nanomd.pardn.io)** — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output.
+- **[QuickUI](https://quickui.pardn.io)** — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime.
 
 ### Production
 
@@ -90,7 +91,6 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 
 **Frontend**
 
-- [QuickUI](https://quickui.pardn.io)
 - [NanoJSON](https://nanojson.pardn.io)
 - (Archive) [FlexPlyr](https://flexplyr.pardn.io)
 - (Archive) [RenderJS](https://renderjs.pardn.io)

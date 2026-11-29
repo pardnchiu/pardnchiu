@@ -1,4 +1,4 @@
-最後更新：2026-11-24
+最後更新：2026-11-29
 
 # 邱敬幃 (Pardn Chiu)
 
@@ -48,6 +48,7 @@
 ### 前端
 
 - **[NanoMD](https://nanomd.pardn.io)** — 單次掃描的 TypeScript Markdown 解析器，輸出與渲染器無關的 JSON AST。約 90 ms 渲染 4 MB 文件（比 marked 快 1.1–1.3 倍），按需載入 Mermaid／KaTeX／Chart.js，並輸出經過消毒的 HTML。
+- **[QuickUI](https://quickui.pardn.io)** — 零相依、免建置的原生 JavaScript UI 框架，一個 script 標籤即可使用。資料、迴圈、條件與事件直接綁定在 HTML 模板中；批次 Proxy 響應式只重算受影響的綁定區塊並於下一個 animation frame 套用，執行期即可切換 i18n 語系。
 
 ### 產品
 
@@ -91,7 +92,6 @@
 
 **前端**
 
-- [QuickUI](https://quickui.pardn.io)
 - [NanoJSON](https://nanojson.pardn.io)
 - （封存）[FlexPlyr](https://flexplyr.pardn.io)
 - （封存）[RenderJS](https://renderjs.pardn.io)
