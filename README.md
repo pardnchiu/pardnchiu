@@ -41,13 +41,13 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 ### Libraries
 
 - **[go-queue](https://go-queue.pardn.io)** — Priority task queue with five levels on one min-heap, anti-starvation promotion, a dedicated retry tier, panic isolation, and deadline-bound graceful shutdown.
-- **[go-scheduler](https://go-scheduler.pardn.io)** — Cron scheduler with task dependency chains (stop or skip on failure), per-task timeouts, and a min-heap event loop that supports adding and removing tasks at runtime. [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go)
-- **[go-jwt](https://go-jwt.pardn.io)** — ES256 JWT with instant revocation through a Redis JTI whitelist, device-fingerprint binding, and lock-guarded refresh rotation that stays safe across instances. [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go)
+- **[go-scheduler](https://go-scheduler.pardn.io)** [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) — Cron scheduler with task dependency chains (stop or skip on failure), per-task timeouts, and a min-heap event loop that supports adding and removing tasks at runtime.
+- **[go-jwt](https://go-jwt.pardn.io)** [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) — ES256 JWT with instant revocation through a Redis JTI whitelist, device-fingerprint binding, and lock-guarded refresh rotation that stays safe across instances.
 
 ### Frontend
 
-- **[NanoMD](https://nanomd.pardn.io)** — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output. [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd)
-- **[QuickUI](https://quickui.pardn.io)** — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime. [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui)
+- **[NanoMD](https://nanomd.pardn.io)** [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output.
+- **[QuickUI](https://quickui.pardn.io)** [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime.
 
 ### Production
 
