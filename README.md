@@ -46,8 +46,8 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 
 ### Frontend
 
-- **[NanoMD](https://nanomd.pardn.io)** — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output.
-- **[QuickUI](https://quickui.pardn.io)** — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime.
+- **[NanoMD](https://nanomd.pardn.io)** — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output. [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd)
+- **[QuickUI](https://quickui.pardn.io)** — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime. [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui)
 
 ### Production
 
