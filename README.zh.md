@@ -42,13 +42,13 @@
 ### 函式庫
 
 - **[go-queue](https://go-queue.pardn.io)** — 以單一 min-heap 承載五個優先等級的任務佇列，具備防飢餓升級、獨立的重試層級、panic 隔離，以及有期限的優雅關閉。
-- **[go-scheduler](https://go-scheduler.pardn.io)** [![Awesome Go 收錄](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) — Cron 排程器，支援任務相依鏈（失敗時停止或略過）、各任務逾時，以及可在執行期間新增與移除任務的 min-heap 事件迴圈。
-- **[go-jwt](https://go-jwt.pardn.io)** [![Awesome Go 收錄](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) — ES256 JWT，透過 Redis JTI 白名單即時撤銷、綁定裝置指紋，並以鎖保護的 refresh 輪替確保跨實例安全。
+- [![Awesome Go 收錄](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-scheduler](https://go-scheduler.pardn.io)** — Cron 排程器，支援任務相依鏈（失敗時停止或略過）、各任務逾時，以及可在執行期間新增與移除任務的 min-heap 事件迴圈。
+- [![Awesome Go 收錄](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-jwt](https://go-jwt.pardn.io)** — ES256 JWT，透過 Redis JTI 白名單即時撤銷、綁定裝置指紋，並以鎖保護的 refresh 輪替確保跨實例安全。
 
 ### 前端
 
-- **[NanoMD](https://nanomd.pardn.io)** [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) — 單次掃描的 TypeScript Markdown 解析器，輸出與渲染器無關的 JSON AST。約 90 ms 渲染 4 MB 文件（比 marked 快 1.1–1.3 倍），按需載入 Mermaid／KaTeX／Chart.js，並輸出經過消毒的 HTML。
-- **[QuickUI](https://quickui.pardn.io)** [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) — 零相依、免建置的原生 JavaScript UI 框架，一個 script 標籤即可使用。資料、迴圈、條件與事件直接綁定在 HTML 模板中；批次 Proxy 響應式只重算受影響的綁定區塊並於下一個 animation frame 套用，執行期即可切換 i18n 語系。
+- [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) **[NanoMD](https://nanomd.pardn.io)** — 單次掃描的 TypeScript Markdown 解析器，輸出與渲染器無關的 JSON AST。約 90 ms 渲染 4 MB 文件（比 marked 快 1.1–1.3 倍），按需載入 Mermaid／KaTeX／Chart.js，並輸出經過消毒的 HTML。
+- [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) **[QuickUI](https://quickui.pardn.io)** — 零相依、免建置的原生 JavaScript UI 框架，一個 script 標籤即可使用。資料、迴圈、條件與事件直接綁定在 HTML 模板中；批次 Proxy 響應式只重算受影響的綁定區塊並於下一個 animation frame 套用，執行期即可切換 i18n 語系。
 
 ### 產品
 
