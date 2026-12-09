@@ -1,4 +1,4 @@
-最終更新：2026-12-03
+最終更新：2026-12-09
 
 # 邱敬幃 (Pardn Chiu)
 
@@ -11,9 +11,9 @@
 
 ---
 
-<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" align="left" width=96 height=96></a>
+<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" alt="Agenvoy ロゴ" align="left" width=96 height=96></a>
 
-### [Agenvoy](https://agenvoy.com/)
+## [Agenvoy](https://agenvoy.com/)
 
 **単一の Go バイナリで提供され、あなた自身のマシン上で daemon として 24 時間稼働するプライベート AI agent です。**<br>
 タスクを一文で伝えるだけで、Agenvoy が手順を計画し、ツールを呼び出し、結果を届けます。合うツールがなければ新しく書き、サンドボックスでテストし、再利用のために保存します。
@@ -28,28 +28,28 @@
 
 ---
 
-### AI
+## AI
 
 - **[go-llm-router](https://go-llm-router.pardn.io)** — 15 の LLM プロバイダーを統一する Go インターフェースです。`provider@model` 文字列から任意のモデルを解決し、Claude、Gemini、OpenAI の推論レベルを 6 段階に正規化し、各ベンダーのトークンとキャッシュの使用量を 1 つの形式にまとめます。Agenvoy から切り出されたもので、現在の Agenvoy は完全にこの上で動作しています。
 - **[ToriiDB](https://toriidb.pardn.io)** — ベクトル検索を内蔵した組み込み型の Go JSON キーバリューストアです。データディレクトリを最初に開いたプロセスが共有の unix-socket daemon となり、書き込みは追記ログに fsync され、アトミックなスナップショットで圧縮されます。16 のデータベースで 17 の Redis スタイルのコマンドが動作します。
 
-### インフラストラクチャ
+## インフラストラクチャ
 
 - **[HakoRun](https://hakorun.pardn.io)** — Docker や Kubernetes を使わないセルフホスト型 FaaS です。Python、JS、TS の関数をアップロードすれば HTTP 経由で呼び出せます。各実行は Bubblewrap で隔離され（すべての namespace を分離、ネットワークなし、capabilities を削除）、systemd slice でリソースが制限され、タイムスタンプで固定されたバージョンとともに SSE でストリーミングされます。
 - **[QemuRun-pve](https://qemurun-pve.pardn.io)** — 1 回の API 呼び出しで、公式クラウドイメージから SSH 接続可能な Proxmox VE 上の VM を作成します。並行する VMID/IP の割り当てを処理し、クラスター全体で共通の CPU ベースラインを検出して VM の移行可能性を保ち、SSH 経由で各ノードに `qm` を振り分けます。すべてのプロビジョニング段階は SSE でストリーミングされます。
 
-### ライブラリ
+## ライブラリ
 
 - **[go-queue](https://go-queue.pardn.io)** — 1 つの min-heap 上に 5 段階の優先度を持つタスクキューです。飢餓防止の昇格、専用のリトライ層、panic の隔離、期限付きのグレースフルシャットダウンを備えています。
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-scheduler](https://go-scheduler.pardn.io)** — タスクの依存チェーン（失敗時に停止またはスキップ）、タスクごとのタイムアウト、実行中のタスク追加と削除に対応する min-heap イベントループを備えた cron スケジューラーです。
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-jwt](https://go-jwt.pardn.io)** — Redis の JTI ホワイトリストによる即時失効、デバイスフィンガープリントのバインド、インスタンス間でも安全なロック保護付きの refresh ローテーションを備えた ES256 JWT です。
 
-### フロントエンド
+## フロントエンド
 
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) **[NanoMD](https://nanomd.pardn.io)** — レンダラーに依存しない JSON AST を出力する、シングルパスの TypeScript Markdown パーサーです。4 MB のドキュメントを約 90 ms でレンダリングし（marked より 1.1–1.3 倍高速）、Mermaid / KaTeX / Chart.js のオンデマンド描画とサニタイズ済みの HTML 出力に対応しています。
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) **[QuickUI](https://quickui.pardn.io)** — ビルド不要で、script タグ 1 つから動作する依存ゼロのバニラ JavaScript UI フレームワークです。データ、ループ、条件分岐、イベントを HTML テンプレートに直接バインドし、バッチ化された Proxy リアクティビティが影響を受けたバインディングブロックだけを次の animation frame で再計算します。i18n のロケールは実行時に切り替えられます。
 
-### プロダクト
+## プロダクト
 
 - **[JOBALL](https://joball.tw)** — 台湾のフリーランス専門家マーケットプレイス · **ピーク時ユーザー 1 万人 / 月間 34 万ビュー**
 

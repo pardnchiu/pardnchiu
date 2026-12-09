@@ -1,4 +1,4 @@
-마지막 업데이트: 2026-12-03
+마지막 업데이트: 2026-12-09
 
 # Pardn Chiu (邱敬幃)
 
@@ -11,9 +11,9 @@
 
 ---
 
-<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" align="left" width=96 height=96></a>
+<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" alt="Agenvoy 로고" align="left" width=96 height=96></a>
 
-### [Agenvoy](https://agenvoy.com/)
+## [Agenvoy](https://agenvoy.com/)
 
 **단일 Go 바이너리로 제공되며, 사용자의 컴퓨터에서 daemon으로 24시간 실행되는 프라이빗 AI agent입니다.**<br>
 작업을 한 문장으로 설명하면 Agenvoy가 단계를 계획하고, 도구를 호출하고, 결과를 전달합니다. 맞는 도구가 없으면 새로 작성하고, 샌드박스에서 테스트한 뒤, 재사용할 수 있도록 보관합니다.
@@ -28,28 +28,28 @@
 
 ---
 
-### AI
+## AI
 
 - **[go-llm-router](https://go-llm-router.pardn.io)** — 15개 LLM 제공업체를 위한 통합 Go 인터페이스입니다. `provider@model` 문자열로 모든 모델을 확인하고, Claude, Gemini, OpenAI의 추론 수준을 6단계로 정규화하며, 각 공급업체의 토큰 및 캐시 사용량을 하나의 형식으로 통합합니다. Agenvoy에서 분리되었으며, 현재 Agenvoy는 전적으로 이 위에서 동작합니다.
 - **[ToriiDB](https://toriidb.pardn.io)** — 벡터 검색을 내장한 임베디드 Go JSON 키-값 저장소입니다. 데이터 디렉터리를 처음 연 프로세스가 공유 unix-socket daemon이 되고, 쓰기는 추가 전용 로그에 fsync되며 원자적 스냅샷으로 압축되고, 16개 데이터베이스에서 17개의 Redis 스타일 명령이 동작합니다.
 
-### 인프라
+## 인프라
 
 - **[HakoRun](https://hakorun.pardn.io)** — Docker나 Kubernetes 없이 사용하는 셀프 호스팅 FaaS입니다. Python, JS 또는 TS 함수를 업로드하면 HTTP로 호출할 수 있습니다. 각 실행은 Bubblewrap에 격리되고(모든 namespace 분리, 네트워크 없음, capabilities 제거), systemd slice로 자원이 제한되며, 타임스탬프로 고정된 버전과 함께 SSE로 스트리밍됩니다.
 - **[QemuRun-pve](https://qemurun-pve.pardn.io)** — API 호출 한 번으로 공식 클라우드 이미지에서 SSH 접속이 가능한 Proxmox VE VM을 만듭니다. 동시 VMID/IP 할당을 처리하고, 클러스터 전체의 공통 CPU 기준선을 감지해 VM의 마이그레이션 가능성을 유지하며, SSH를 통해 노드 간에 `qm`을 분배합니다. 모든 프로비저닝 단계는 SSE로 스트리밍됩니다.
 
-### 라이브러리
+## 라이브러리
 
 - **[go-queue](https://go-queue.pardn.io)** — 하나의 min-heap에서 5단계 우선순위를 처리하는 작업 큐입니다. 기아 방지 승격, 전용 재시도 계층, panic 격리, 기한이 있는 graceful shutdown을 제공합니다.
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-scheduler](https://go-scheduler.pardn.io)** — 작업 의존성 체인(실패 시 중지 또는 건너뛰기), 작업별 타임아웃, 실행 중 작업 추가와 제거를 지원하는 min-heap 이벤트 루프를 갖춘 cron 스케줄러입니다.
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-jwt](https://go-jwt.pardn.io)** — Redis JTI 화이트리스트를 통한 즉시 폐기, 기기 지문 바인딩, 인스턴스 간에도 안전한 잠금 보호 refresh 회전을 제공하는 ES256 JWT입니다.
 
-### 프런트엔드
+## 프런트엔드
 
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) **[NanoMD](https://nanomd.pardn.io)** — 렌더러에 독립적인 JSON AST를 출력하는 싱글 패스 TypeScript Markdown 파서입니다. 4 MB 문서를 약 90 ms에 렌더링하며(marked보다 1.1–1.3배 빠름), Mermaid / KaTeX / Chart.js 온디맨드 렌더링과 정제된 HTML 출력을 지원합니다.
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) **[QuickUI](https://quickui.pardn.io)** — 빌드 단계 없이 script 태그 하나로 실행되는 의존성 없는 바닐라 JavaScript UI 프레임워크입니다. 데이터, 반복문, 조건문, 이벤트를 HTML 템플릿에 직접 바인딩하고, 배치 처리된 Proxy 반응성이 영향을 받은 바인딩 블록만 다음 animation frame에서 다시 계산하며, i18n 로캘은 런타임에 전환됩니다.
 
-### 제품
+## 제품
 
 - **[JOBALL](https://joball.tw)** — 대만의 프리랜서 전문가 마켓플레이스 · **최대 사용자 1만 명 / 월간 조회수 34만 회**
 

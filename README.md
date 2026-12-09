@@ -1,4 +1,4 @@
-Last updated: 2026-11-30
+Last updated: 2026-12-09
 
 # Pardn Chiu (邱敬幃)
 
@@ -11,9 +11,9 @@ Last updated: 2026-11-30
 
 ---
 
-<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" align="left" width=96 height=96></a>
+<a href="https://agenvoy.com/"><img src="https://avatars.githubusercontent.com/u/260084267?s=200&v=4" alt="Agenvoy logo" align="left" width=96 height=96></a>
 
-### [Agenvoy](https://agenvoy.com/)
+## [Agenvoy](https://agenvoy.com/)
 
 **A private AI agent that runs 24/7 as a daemon on your own machine, shipped as a single Go binary.**<br>
 Describe a task in one sentence and Agenvoy plans the steps, calls tools, and delivers the result. When no tool fits, it writes a new one, tests it in a sandbox, and keeps it for reuse.
@@ -28,28 +28,28 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 
 ---
 
-### AI
+## AI
 
 - **[go-llm-router](https://go-llm-router.pardn.io)** — Unified Go interface for 15 LLM providers. Resolve any model from a `provider@model` string, normalize six reasoning levels across Claude, Gemini, and OpenAI, and fold every vendor's token and cache usage into one shape. Extracted from Agenvoy, which now runs entirely on it.
 - **[ToriiDB](https://toriidb.pardn.io)** — Embedded Go JSON key-value store with built-in vector search. The first process on a data directory becomes a shared unix-socket daemon, writes are fsynced to an append log with atomic snapshot compaction, and 17 Redis-style commands run across 16 databases.
 
-### Infrastructure
+## Infrastructure
 
 - **[HakoRun](https://hakorun.pardn.io)** — Self-hosted FaaS without Docker or Kubernetes. Upload a Python, JS, or TS function and call it over HTTP; each run is isolated in Bubblewrap (all namespaces unshared, no network, capabilities dropped), capped by a systemd slice, and streamed back over SSE with timestamp-pinned versions.
 - **[QemuRun-pve](https://qemurun-pve.pardn.io)** — One API call from an official cloud image to an SSH-ready VM on Proxmox VE. Handles concurrent VMID/IP allocation, detects the cluster-wide common CPU baseline to keep VMs migratable, and dispatches `qm` across nodes over SSH, with every provisioning stage streamed over SSE.
 
-### Libraries
+## Libraries
 
 - **[go-queue](https://go-queue.pardn.io)** — Priority task queue with five levels on one min-heap, anti-starvation promotion, a dedicated retry tier, panic isolation, and deadline-bound graceful shutdown.
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-scheduler](https://go-scheduler.pardn.io)** — Cron scheduler with task dependency chains (stop or skip on failure), per-task timeouts, and a min-heap event loop that supports adding and removing tasks at runtime.
 - [![Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go) **[go-jwt](https://go-jwt.pardn.io)** — ES256 JWT with instant revocation through a Redis JTI whitelist, device-fingerprint binding, and lock-guarded refresh rotation that stays safe across instances.
 
-### Frontend
+## Frontend
 
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/nanomd)](https://www.jsdelivr.com/package/npm/@pardnchiu/nanomd) **[NanoMD](https://nanomd.pardn.io)** — Single-pass TypeScript Markdown parser with a renderer-agnostic JSON AST. Renders a 4 MB document in about 90 ms (1.1–1.3× faster than marked), with on-demand Mermaid / KaTeX / Chart.js and sanitized HTML output.
 - [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/@pardnchiu/quickui)](https://www.jsdelivr.com/package/npm/@pardnchiu/quickui) **[QuickUI](https://quickui.pardn.io)** — Zero-dependency vanilla JavaScript UI framework that runs from a single script tag with no build step. Data, loops, conditionals and events bind directly in HTML templates; batched Proxy reactivity recomputes only the affected binding blocks on the next animation frame, and i18n locales switch at runtime.
 
-### Production
+## Production
 
 - **[JOBALL](https://joball.tw)** — Freelance expert marketplace in Taiwan · **peak 10K users / 340K monthly views**
 
