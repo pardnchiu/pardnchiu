@@ -1,4 +1,4 @@
-마지막 업데이트: 2026-12-09
+마지막 업데이트: 2026-12-26
 
 # Pardn Chiu (邱敬幃)
 
@@ -111,19 +111,19 @@
 
 **PHP**
 
-- (보관됨) [php-async](https://github.com/pardnio/php-async)
-- (보관됨) [php-mysql-cli](https://github.com/pardnio/php-mysql-cli)
-- (보관됨) [php-redis-cli](https://github.com/pardnio/php-redis-cli)
-- (보관됨) [php-cache-fallback](https://github.com/pardnio/php-cache-fallback)
-- (보관됨) [php-session-fallback](https://github.com/pardnio/php-session-fallback)
-- (보관됨) [php-mailer](https://github.com/pardnio/php-mailer)
+- (보관됨) [php-async](https://php-async.pardn.io)
+- (보관됨) [php-mysql-cli](https://php-mysql-cli.pardn.io)
+- (보관됨) [php-redis-cli](https://php-redis-cli.pardn.io)
+- (보관됨) [php-cache-fallback](https://php-cache-fallback.pardn.io)
+- (보관됨) [php-session-fallback](https://php-session-fallback.pardn.io)
+- (보관됨) [php-mailer](https://php-mailer.pardn.io)
 
 **iOS**
 
 - (보관됨) [ExSwift](https://github.com/pardnio/ExSwift)
 - (보관됨) [demo-swiftui](https://github.com/pardnio/demo-swiftui)
-- (보관됨) [demo-swift-firebase-messaging](https://github.com/pardnio/demo-swift-firebase-messaging)
-- (보관됨) [demo-swift-moneybook](https://github.com/pardnio/demo-swift-moneybook)
+- (보관됨) [demo-swift-firebase-messaging](https://demo-swift-firebase-messaging.pardn.io)
+- (보관됨) [demo-swift-moneybook](https://demo-swift-moneybook.pardn.io)
 
 **Infra / Shell**
 

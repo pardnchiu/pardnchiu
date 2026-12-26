@@ -1,4 +1,4 @@
-Last updated: 2026-12-09
+Last updated: 2026-12-26
 
 # Pardn Chiu (邱敬幃)
 
@@ -111,19 +111,19 @@ Describe a task in one sentence and Agenvoy plans the steps, calls tools, and de
 
 **PHP**
 
-- (Archive) [php-async](https://github.com/pardnio/php-async)
-- (Archive) [php-mysql-cli](https://github.com/pardnio/php-mysql-cli)
-- (Archive) [php-redis-cli](https://github.com/pardnio/php-redis-cli)
-- (Archive) [php-cache-fallback](https://github.com/pardnio/php-cache-fallback)
-- (Archive) [php-session-fallback](https://github.com/pardnio/php-session-fallback)
-- (Archive) [php-mailer](https://github.com/pardnio/php-mailer)
+- (Archive) [php-async](https://php-async.pardn.io)
+- (Archive) [php-mysql-cli](https://php-mysql-cli.pardn.io)
+- (Archive) [php-redis-cli](https://php-redis-cli.pardn.io)
+- (Archive) [php-cache-fallback](https://php-cache-fallback.pardn.io)
+- (Archive) [php-session-fallback](https://php-session-fallback.pardn.io)
+- (Archive) [php-mailer](https://php-mailer.pardn.io)
 
 **iOS**
 
 - (Archive) [ExSwift](https://github.com/pardnio/ExSwift)
 - (Archive) [demo-swiftui](https://github.com/pardnio/demo-swiftui)
-- (Archive) [demo-swift-firebase-messaging](https://github.com/pardnio/demo-swift-firebase-messaging)
-- (Archive) [demo-swift-moneybook](https://github.com/pardnio/demo-swift-moneybook)
+- (Archive) [demo-swift-firebase-messaging](https://demo-swift-firebase-messaging.pardn.io)
+- (Archive) [demo-swift-moneybook](https://demo-swift-moneybook.pardn.io)
 
 **Infra / Shell**
 

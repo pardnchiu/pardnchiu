@@ -1,4 +1,4 @@
-最終更新：2026-12-09
+最終更新：2026-12-26
 
 # 邱敬幃 (Pardn Chiu)
 
@@ -111,19 +111,19 @@
 
 **PHP**
 
-- （アーカイブ）[php-async](https://github.com/pardnio/php-async)
-- （アーカイブ）[php-mysql-cli](https://github.com/pardnio/php-mysql-cli)
-- （アーカイブ）[php-redis-cli](https://github.com/pardnio/php-redis-cli)
-- （アーカイブ）[php-cache-fallback](https://github.com/pardnio/php-cache-fallback)
-- （アーカイブ）[php-session-fallback](https://github.com/pardnio/php-session-fallback)
-- （アーカイブ）[php-mailer](https://github.com/pardnio/php-mailer)
+- （アーカイブ）[php-async](https://php-async.pardn.io)
+- （アーカイブ）[php-mysql-cli](https://php-mysql-cli.pardn.io)
+- （アーカイブ）[php-redis-cli](https://php-redis-cli.pardn.io)
+- （アーカイブ）[php-cache-fallback](https://php-cache-fallback.pardn.io)
+- （アーカイブ）[php-session-fallback](https://php-session-fallback.pardn.io)
+- （アーカイブ）[php-mailer](https://php-mailer.pardn.io)
 
 **iOS**
 
 - （アーカイブ）[ExSwift](https://github.com/pardnio/ExSwift)
 - （アーカイブ）[demo-swiftui](https://github.com/pardnio/demo-swiftui)
-- （アーカイブ）[demo-swift-firebase-messaging](https://github.com/pardnio/demo-swift-firebase-messaging)
-- （アーカイブ）[demo-swift-moneybook](https://github.com/pardnio/demo-swift-moneybook)
+- （アーカイブ）[demo-swift-firebase-messaging](https://demo-swift-firebase-messaging.pardn.io)
+- （アーカイブ）[demo-swift-moneybook](https://demo-swift-moneybook.pardn.io)
 
 **Infra / Shell**
 
